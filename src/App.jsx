@@ -29,7 +29,7 @@ const App = () => {
           muted
           playsInline
           onEnded={() => setLoading(false)}
-          className="w-170 h-80 object-cover"
+          className="w-150 h-80 object-cover"
         />
       </div>
     );

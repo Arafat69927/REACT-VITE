@@ -21,16 +21,16 @@ const Project = () => {
   const leftProjects = [
     { name: "Portfolio Website", link: "https://taupe-taiyaki-fcadf3.netlify.app/" },
     { name: "Company Portfolio", link: "https://darling-kangaroo-a9b3e3.netlify.app/" },
-    { name: "Agriculture", link: "https://funny-peony-0164e6.netlify.app/" },
-    { name: "CSS Animations", link: "https://shimmering-phoenix-6f8f14.netlify.app/" },
+    { name: "Agriculture", link: "https://luxury-maamoul-24bacd.netlify.app/" },
+  
     
   ];
 
   const rightProjects = [
     { name: "CSS Animations - 1", link:"https://tranquil-gecko-fb9be4.netlify.app/" },
-    { name: "JavaScript-Searching-page", link: "https://rad-babka-efe6ab.netlify.app/"},
+    { name: "JavaScript-Searching-page", link: "https://wonderful-alfajores-997243.netlify.app/"},
     { name: "E-commerce Landing", link: "https://tranquil-gecko-fb9be4.netlify.app/" },
-    { name: "AAEC Protfolio", link: "https://rad-babka-efe6ab.netlify.app/" },
+   
   ];
 
   return (

@@ -21,7 +21,7 @@ const Navbar = () => {
       </div>
 
       {/* 🟢 Mobile + Tablet Menu Icon */}
-      <div className="lg:hidden fixed top-2 left-100 z-50 cursor-pointer">
+      <div className="lg:hidden fixed top-2 left-80 z-50 cursor-pointer">
 
         {/* Icon Button */}
         <div className="px-3 py-2 rounded-2xl 
@@ -34,8 +34,8 @@ const Navbar = () => {
 
         {/* Dropdown Menu */}
         {open && (
-          <ul className="mt-2 flex flex-col items-start gap-3 
-          px-4 py-3 rounded-2xl 
+          <ul className="mt-5 pt-4 flex flex-col items-start gap-3 
+          px-3 py-4 rounded-2xl 
           bg-white/10 backdrop-blur-md border border-white/20 
           text-white font-mono min-w-[140px]">
 
