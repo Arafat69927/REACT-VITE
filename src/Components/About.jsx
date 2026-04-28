@@ -85,21 +85,21 @@ const About = () => {
                   whileHover={{ y: -5, scale: 1.2 }}
                   href="#"
                 >
-                  <FaGithub />
+                  <a href="https://github.com/Arafat69927"><FaGithub /></a>
                 </motion.a>
 
                 <motion.a
                   whileHover={{ y: -5, scale: 1.2 }}
                   href="#"
                 >
-                  <IoLogoLinkedin />
+                  <a href="https://www.linkedin.com/in/yeasin-arafat-b16924273/"><IoLogoLinkedin /></a>
                 </motion.a>
 
                 <motion.a
                   whileHover={{ y: -5, scale: 1.2 }}
                   href="#"
                 >
-                  <FaInstagram />
+                  <a href="https://www.instagram.com/arafat6306/?hl=en"><FaInstagram /></a>
                 </motion.a>
               </motion.div>
             </motion.aside>

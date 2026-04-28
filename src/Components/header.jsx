@@ -3,12 +3,13 @@ import Icon from "../assets/online status icon.png";
 import Bounce from "../assets/arrow-removebg-preview.png";
 import Image from "../assets/home page pic.png";
 import { motion } from "framer-motion";
+import Resume from "../assets/resume.png";
 
 const Header = () => {
   return (
     <motion.section
       id="home"
-      className="relative text-white min-h-screen overflow-hidden bg-cover bg-center"
+      className="relative text-amber-500 min-h-screen overflow-hidden bg-cover bg-center "
       style={{ backgroundImage: `url(${Image})` }}
       initial={{ scale: 1.1 }}
       animate={{ scale: 1 }}
@@ -17,10 +18,10 @@ const Header = () => {
       {/* 🌑 Gradient Overlay (better than flat black) */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 backdrop-blur-[2px]" />
 
-      {/* 🔥 Content */}
+      {/*  Content */}
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4">
 
-        {/* 🔝 Navbar */}
+        {/* Navbar */}
         <header className="absolute top-0 left-0 w-full px-6 py-4 flex justify-between items-center backdrop-blur-md bg-white/5 border-b border-white/10">
 
           <motion.h1
@@ -36,7 +37,7 @@ const Header = () => {
 
         </header>
 
-        {/* 🧊 Profile Card */}
+        {/*  Profile Card */}
         <motion.div
           initial={{ opacity: 0, scale: 0.8, y: 60 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -82,15 +83,16 @@ const Header = () => {
             I craft modern, responsive and animated UI using React & Tailwind.
           </p>
 
-          <motion.button
+          <a href={Resume} download target="_blank" rel="noopener noreferrer"><motion.button
             whileHover={{ scale: 1.08 }}
             whileTap={{ scale: 0.95 }}
             className="px-5 py-2 text-sm sm:text-base 
             rounded-xl bg-white/10 border border-white/30 
-            hover:bg-white/20 transition-all duration-300 shadow-md"
+            hover:bg-white/20 transition-all duration-300 shadow-md cursor-pointer"
+            
           >
             View Resume
-          </motion.button>
+          </motion.button></a>
         </motion.div>
 
         {/* ⬇ Scroll Indicator */}
