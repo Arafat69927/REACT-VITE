@@ -3,7 +3,7 @@ import Icon from "../assets/online status icon.png";
 import Bounce from "../assets/arrow-removebg-preview.png";
 import Image from "../assets/home page pic.png";
 import { motion } from "framer-motion";
-import Resume from "../assets/resume.png";
+import Resume from "../assets/new_resume_page1.png";
 
 const Header = () => {
   return (

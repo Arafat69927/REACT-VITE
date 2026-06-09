@@ -27,7 +27,7 @@ const Project = () => {
   ];
 
   const rightProjects = [
-    { name: "CSS Animations - 1", link:"https://tranquil-gecko-fb9be4.netlify.app/" },
+    { name: "CSS Animations - 1", link:"https://shimmering-phoenix-6f8f14.netlify.app/"},
     { name: "JavaScript-Searching-page", link: "https://wonderful-alfajores-997243.netlify.app/"},
     { name: "E-commerce Landing", link: "https://tranquil-gecko-fb9be4.netlify.app/" },
    
